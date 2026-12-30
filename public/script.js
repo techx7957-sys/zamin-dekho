@@ -6,7 +6,7 @@ const API_BASE = "/api";
 window.API_BASE = API_BASE;
 
 // 🔥 Direct Backend URL for fetching uploaded images safely
-const BACKEND_URL = "https://44bb9c51-40f5-4c43-b33d-00c94ae6703f-00-27bu3iwhod13.sisko.replit.dev";
+const BACKEND_URL = "";
 const FRONTEND_URL = window.location.origin;
 
 // Global Scope GPS trackers
