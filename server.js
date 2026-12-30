@@ -219,7 +219,7 @@ app.use(helmet({
             // frame-ancestors supersedes X-Frame-Options; Helmet sets both automatically
             frameAncestors: isProd
                 ? ["'self'", "https://zamindekho.tech", "https://www.zamindekho.tech"]
-                : ["'self'", "https://*.replit.com", "https://*.replit.dev", "https://*.replit.app", "https://*.sisko.replit.dev"]
+       : ["'self'", "https://zamindekho.tech", "https://*.zamindekho.tech", "https://*.vercel.app", "https://cloudinary.com"]
         }
     }
 }));
@@ -247,7 +247,7 @@ app.use(cors({
         }
 
         // 3. Dynamic match ONLY for Replit preview links
-        if (origin.endsWith('.replit.dev') || origin.endsWith('.replit.app')) {
+       if (origin.endsWith('.replit.dev') || origin.endsWith('.replit.app') || origin.endsWith('.vercel.app') || origin.endsWith('zamindekho.tech')) {
             return callback(null, true);
         }
 
