@@ -922,10 +922,11 @@
                 }
             }
 
-            function initChat() {
-                const replitURL = "https://44bb9c51-40f5-4c43-b33d-00c94ae6703f-00-27bu3iwhod13.sisko.replit.dev";
+           function initChat() {
+               const serverURL = "https://zamindekho.tech"; // Ya aapka Vercel backend URL
 
-                socket = io(replitURL, { transports: ["polling", "websocket"], reconnectionAttempts: 5 });
+              socket = io(serverURL, { transports: ["polling", "websocket"], reconnectionAttempts: 5 });
+        }
 
                 socket.on("connect", () => {
                     document.getElementById('chatStatus').innerHTML = `<i class="fas fa-circle me-1" style="font-size:8px;"></i> Secure connection active`;
